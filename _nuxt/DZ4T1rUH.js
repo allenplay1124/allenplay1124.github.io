@@ -1,1 +1,0 @@
-import{z as a,e as s,f as c,g as e,k as r,b4 as l,H as f,b5 as p,a2 as d}from"./T6OXHLJW.js";const u={},m={class:"w-full h-full"};function i(t,h){const n=l,o=p,_=d;return s(),c("div",m,[e(_,null,{default:r(()=>[e(n),f(t.$slots,"default"),e(o)]),_:3})])}const k=a(u,[["render",i]]);export{k as default};

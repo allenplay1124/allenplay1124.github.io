@@ -1,0 +1,1 @@
+import{r as t}from"./DvYRAbyY.js";import a from"./DYcWqyAM.js";import{C as e,e as n,j as s,k as c,h as i}from"./XNui1VXK.js";import"./BN_7HF1G.js";const d={__name:"ProseCaution",setup(p){const o=e();return(r,f)=>(n(),s(a,{color:"error",icon:i(o).ui.icons.caution},{default:c(()=>[t(r.$slots,"default",{mdcUnwrap:"p"})]),_:3},8,["icon"]))}};export{d as default};
