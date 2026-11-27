@@ -56,36 +56,42 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2022-03-26-php-zip</loc>
+        <lastmod>2022-03-26T03:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2022-03-26-php-zip/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2022-04-10-mac-os-tool</loc>
+        <lastmod>2022-04-10T04:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2022-04-10-mas-os-tool/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2022-04-27-develop-tool</loc>
+        <lastmod>2022-04-27T04:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2022-04-27-develop-tool/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2022-05-28-front-end-tool</loc>
+        <lastmod>2022-05-28T03:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2022-06-03-frontend-tool/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-01-17-docker-postgresql-import-export</loc>
+        <lastmod>2023-01-17T03:12:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-01-17-docker-postgresql-import-export/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-02-26-go-lang-setup</loc>
+        <lastmod>2023-02-26T14:07:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-02-26-go-lang-setup/cover.png</image:loc>
         </image:image>
@@ -95,48 +101,56 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-02-27-hello-world</loc>
+        <lastmod>2023-02-27T14:28:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-02-26-go-lang-setup/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-03-01-go-lang-variable</loc>
+        <lastmod>2023-03-01T13:09:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-02-26-go-lang-setup/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-03-07-go-print</loc>
+        <lastmod>2023-03-07T15:26:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-02-26-go-lang-setup/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-03-28-flow-control</loc>
+        <lastmod>2023-03-28T09:34:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-02-26-go-lang-setup/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-05-07-go-function</loc>
+        <lastmod>2023-04-07T14:34:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-02-26-go-lang-setup/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2023-10-04-php-carbon</loc>
+        <lastmod>2023-10-04T10:34:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2023-10-04-php-carbon/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2024-05-01-telegram-bot-get-chat-id</loc>
+        <lastmod>2023-10-04T10:34:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2024-05-01-telegram-bot-get-chat-id/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2024-06-07-ollama</loc>
+        <lastmod>2024-06-07T14:48:30Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2024-06-07-ollama/cover.png</image:loc>
         </image:image>
@@ -146,18 +160,21 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-01-19-2025-new-theme</loc>
+        <lastmod>2025-01-19T14:48:30Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-01-19-2025-new-theme/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-01-20-postgresql-materialzed-view</loc>
+        <lastmod>2025-01-20T07:25:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-01-20-postgresql-materialized-view/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-01-24-mac-os-app</loc>
+        <lastmod>2025-01-24T10:30:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-01-24-mac-os-app/cover.png</image:loc>
         </image:image>
@@ -191,18 +208,21 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-02-05-linux-nohup</loc>
+        <lastmod>2025-02-05T06:30:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-02-05-linux-nohup/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-03-17-open-manus</loc>
+        <lastmod>2025-03-17T06:38:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-03-17-open-manus/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-07-12-gemini-cli</loc>
+        <lastmod>2025-07-12T12:38:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-07-12-gemini-cli/cover.png</image:loc>
         </image:image>
@@ -224,6 +244,7 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-08-05-ai-upscayl</loc>
+        <lastmod>2025-08-05T12:38:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-08-05-ai-upscayl/cover.png</image:loc>
         </image:image>
@@ -239,24 +260,28 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2025-11-16-ffmpeg-getting-started</loc>
+        <lastmod>2025-11-16T08:54:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2025-11-16-ffmpeg-getting-started/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-02-24-opencode</loc>
+        <lastmod>2026-02-24T04:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-02-24-opencode/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-02-27-mole-tutorial</loc>
+        <lastmod>2026-02-27T06:15:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-02-27-mole-tutorial/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-05-15-opencode-context7-mcp</loc>
+        <lastmod>2026-05-15T06:44:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-05-15-opencode-context7-mcp/cover.png</image:loc>
         </image:image>
@@ -266,24 +291,28 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-06-29-opencode-state</loc>
+        <lastmod>2026-06-29T07:02:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-06-29-opencode-state/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-08-16-2026-new-theme</loc>
+        <lastmod>2026-08-16T07:54:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-08-16-2026-new-theme/cover.jpg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-08-23-php-xlswriter</loc>
+        <lastmod>2026-08-23T08:34:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-08-23-php-xlswriter/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-09-01-ai-agent-ghostty-herdr</loc>
+        <lastmod>2026-09-01T04:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-09-01-ai-agent-ghostty-herdr/cover.png</image:loc>
         </image:image>
@@ -293,6 +322,7 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-09-04-herdr-skills</loc>
+        <lastmod>2026-09-04T02:45:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-09-04-herdr-skills/cover.png</image:loc>
         </image:image>
@@ -305,12 +335,14 @@
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-11-01-orca-tutorial</loc>
+        <lastmod>2026-11-01T02:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-11-01-orca-tutorial/cover.png</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://allenplay.net/articles/2026-11-23-ui-component-naming-vibe-coding</loc>
+        <lastmod>2026-11-23T02:00:00Z</lastmod>
         <image:image>
             <image:loc>https://allenplay.net/images/articles/2026-11-23-ui-component-naming-vibe-coding/cover.png</image:loc>
         </image:image>
@@ -742,4 +774,4 @@
         </image:image>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v8.3.4 at 2026-11-27T04:58:17.286Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v8.3.4 at 2026-11-27T05:39:39.225Z -->
