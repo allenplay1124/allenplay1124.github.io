@@ -1,1 +1,0 @@
-import{r as s}from"./C-woaxDB.js";import e from"./BuCmDG62.js";import{C as t,e as a,j as p,k as c,h as n}from"./CkGNZG5A.js";import"./BN_7HF1G.js";const d={__name:"ProseTip",setup(i){const o=t();return(r,f)=>(a(),p(e,{color:"success",icon:n(o).ui.icons.tip},{default:c(()=>[s(r.$slots,"default",{mdcUnwrap:"p"})]),_:3},8,["icon"]))}};export{d as default};
